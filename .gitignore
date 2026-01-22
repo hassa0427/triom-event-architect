@@ -1,0 +1,13 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (Don't upload this! It's huge)
+venv/
+.env
+
+# Local Data (Don't upload your private event docs!)
+*.pdf
+*.xlsx
+chroma_db/
